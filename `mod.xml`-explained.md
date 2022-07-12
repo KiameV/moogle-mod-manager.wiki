@@ -16,5 +16,14 @@ Each field that's contained in `mod.xml` is listed below. The scope of each fiel
       - Version (optional) - specifies the supported `Version`s of the other mod
       - Source - the `Link` of the other mod so users can find it
       - Order (optional) - either `Before` or `After`
-     - Forbid - list of required mods
+    - Forbid - list of required mods
       - [child fields are same as `Require`]
+  - GameVersion (optional) - the version/s of the game this mod supports (still need to see if this is possible to determine)
+  - DonationLink - parent defining ways to support the author
+    - Name - label for this donation means
+    - Link - url to follow to donate
+  - Downloadables (optional) - parent defining where resources can be downloaded from
+    - Name - used internal to this mod to specify a specific downloadable
+    - Source - list of places where this downloadable is available from
+    - InstallType - can be (subject to change) `Bundles`, `Memoria`, `Magicite`, `BepInEx`, `DllPatch`, `Compressed`
+ - 
