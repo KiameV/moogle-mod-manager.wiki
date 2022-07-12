@@ -26,4 +26,8 @@ Each field that's contained in `mod.xml` is listed below. The scope of each fiel
     - Name - used internal to this mod to specify a specific downloadable
     - Source - list of places where this downloadable is available from
     - InstallType - can be (subject to change) `Bundles`, `Memoria`, `Magicite`, `BepInEx`, `DllPatch`, `Compressed`
- - 
+  - DownloadFile (optional) - parent defining the files to install. If specified, `Configurations` will be skipped
+    - DownloadName - matches to one of the `Downloadables` children's `Name`
+    - Files - parent defining each file to install
+      - From - defines which file to move from the download
+      - To - defines where to place the `From` file
