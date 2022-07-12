@@ -11,4 +11,10 @@ Each field that's contained in `mod.xml` is listed below. The scope of each fiel
   - Link - main page where the mod is hosted, like `https://github.com/KiameV/ffprModManager`
   - Preview - main image to display to the user when they're viewing the mod from the app. This needs to be a full url ending in an image format like .jpg, .png, etc. The mod editor will probably shrink the image to about 400x300 pixels so keep that in mind.
   - ModCompatibility - parent node for specifying mod compatibilites
-    - 
+    - Require - list of required mods
+      - ModID - specifies the `ID` of the other mod
+      - Version (optional) - specifies the supported `Version`s of the other mod
+      - Source - the `Link` of the other mod so users can find it
+      - Order (optional) - either `Before` or `After`
+     - Forbid - list of required mods
+      - [child fields are same as `Require`]
