@@ -9,7 +9,7 @@ Each field that's contained in `mod.xml` is listed below. The scope of each fiel
   - **ReleaseDate** - when this version of the mod was released. Format YYYY-MM-DD. Example: `2022-07-11` for "11th of July, 2022"
   - **Category** - this will be a limited set of values like Sprites, Textures, etc but has not been decided yet
   - **Link** - main page where the mod is hosted, like `https://github.com/KiameV/moogle-mod-manager`
-  - **Mod File Link** - list of locations where the mod xml/json file can be found remotely, like `https://github.com/KiameV/moogle-mod-manager/mod.json`
+  - **ModFileLink** - list of locations where the mod xml/json file can be found remotely, like `https://github.com/KiameV/moogle-mod-manager/mod.json`
   - **Preview** - main image to display to the user when they're viewing the mod from the app. This needs to be a full url ending in an image format like .jpg, .png, etc. The mod editor will probably shrink the image to about 400x300 pixels so keep that in mind.
   - **ModCompatibility** - parent node for specifying mod compatibilites
     - **Require** - list of required mods
