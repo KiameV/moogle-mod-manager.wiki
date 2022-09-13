@@ -12,8 +12,26 @@ Also, due to limitations with translating html to markdown, the mods' descriptio
 For mods that have choices for install, optional content, or want to clean up the mod's description the following steps can be used to _publish a nexus mod to M3_.
 
 1. From `Author`, select "New From Nexus"
+
 ![image](https://user-images.githubusercontent.com/26260306/189808392-f3cbde3c-74a2-4330-8ae8-738c361f45ef.png)
-2. 
+
+1. Paste a link to the mod in the next window and press "ok"
+
+![image](https://user-images.githubusercontent.com/26260306/189809848-f5ce3436-96d5-4e7d-8911-52d274b0e53b.png)
+
+### Nexus Mod Definition
+![image](https://user-images.githubusercontent.com/26260306/189809915-8f142a31-570e-406a-8466-c052db491dc8.png)
+
+On this page, there are multiple tabs to help define the mod. M3 will try its best to populate the fields.
+
+Tab descriptions:
+* Mod - General mod information
+* Description - Where the mod's description can be edited using _markdown_ - https://www.markdownguide.org/basic-syntax/
+  * Currently, M3's markdown only supports paragraphs, text styles, code and quote blocks, 2 levels of header, lists (bullets and ordered) and horizontal rules
+* Compatibility - Specifies which mods are required for this mod to work and which mods are not compatible with this mod.
+* Donation Links - List ways donations are accepted.
+* Always Install - 
+
 
 ## Hosted Mods
 Mods that are self-hosted and published through M3 must be accessible somewhere: github, personal website, etc.
