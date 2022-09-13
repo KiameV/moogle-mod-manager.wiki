@@ -11,11 +11,11 @@ Also, due to limitations with translating html to markdown, the mods' descriptio
 
 For mods that have choices for install, optional content, or want to clean up the mod's description the following steps can be used to _publish a nexus mod to M3_.
 
-1. From `Author`, select "New From Nexus"
+From `Author`, select "New From Nexus"
 
 ![image](https://user-images.githubusercontent.com/26260306/189808392-f3cbde3c-74a2-4330-8ae8-738c361f45ef.png)
 
-1. Paste a link to the mod in the next window and press "ok"
+Paste a link to the mod in the next window and press "ok"
 
 ![image](https://user-images.githubusercontent.com/26260306/189809848-f5ce3436-96d5-4e7d-8911-52d274b0e53b.png)
 
