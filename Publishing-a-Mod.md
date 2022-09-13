@@ -25,7 +25,7 @@ Paste a link to the mod in the next window and press "ok"
 On this page, there are multiple tabs to help define the mod. M3 will try its best to populate the fields.
 
 Tab descriptions: (click the link to get more information for each screen)
-* [Mod](Mod) - General mod information
+* [NexusMod](Mod) - General mod information
 * [Description](Description) - Where the mod's description can be edited using _markdown_ - https://www.markdownguide.org/basic-syntax/
   * Currently, M3's markdown only supports paragraphs, text styles, code and quote blocks, 2 levels of header, lists (bullets and ordered) and horizontal rules
 * [Compatibility](Compatibility) - Specifies which mods are required for this mod to work and which mods are not compatible with this mod.
