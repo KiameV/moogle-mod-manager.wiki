@@ -24,14 +24,14 @@ For mods that have choices for install, optional content, or want to clean up th
 
 On this page, there are multiple tabs to help define the mod. M3 will try its best to populate the fields.
 
-Tab descriptions:
+Tab descriptions: (click the link to get more information for each screen)
 * Mod - General mod information
 * Description - Where the mod's description can be edited using _markdown_ - https://www.markdownguide.org/basic-syntax/
   * Currently, M3's markdown only supports paragraphs, text styles, code and quote blocks, 2 levels of header, lists (bullets and ordered) and horizontal rules
 * Compatibility - Specifies which mods are required for this mod to work and which mods are not compatible with this mod.
 * Donation Links - List ways donations are accepted.
-* Always Install - 
-
+* Always Install - (Optional) Defines which files and/or directories will always be installed. If no Configuration is needed, use this. This can be used in tandem with Configurations as well.
+* Configuration - (Optional) Defines choices for the user and facilitates which files and/or directories to install based on the user's choices.
 
 ## Hosted Mods
 Mods that are self-hosted and published through M3 must be accessible somewhere: github, personal website, etc.
