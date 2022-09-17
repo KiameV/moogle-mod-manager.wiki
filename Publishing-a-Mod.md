@@ -25,12 +25,12 @@ Paste a link to the mod in the next window and press "ok"
 On this page, there are multiple tabs to help define the mod. M3 will try its best to populate the fields.
 
 Tab descriptions: (click the link to get more information for each screen)
-* [Mod](Nexus-%60Mod%60-Tab) - General mod information
-* [Description](%60Description%60-Tab) - Where the mod's description can be edited using _markdown_
-* [Compatibility](CompatibilityTab) - Specifies which mods are required for this mod to work and which mods are not compatible with this mod.
-* [Donation Links](DonationLinksTab) - List ways donations are accepted.
-* [Always Install](AlwaysInstallTab) - (Optional) Defines which files and/or directories will always be installed. If no Configuration is needed, use this. This can be used in tandem with Configurations as well.
-* [Configuration](ConfigurationTab) - (Optional) Defines choices for the user and facilitates which files and/or directories to install based on the user's choices.
+* [Mod](Mod-Tab-(Nexus)) - General mod information
+* [Description](Description-Tab) - Where the mod's description can be edited using _markdown_
+* [Compatibility](Compatibility-Tab) - Specifies which mods are required for this mod to work and which mods are not compatible with this mod.
+* [Donation Links](Donation-Links-Tab) - List ways donations are accepted.
+* [Always Install](Always-Install-Tab) - (Optional) Defines which files and/or directories will always be installed. If no Configuration is needed, use this. This can be used in tandem with Configurations as well.
+* [Configurations](Configurations-Tab) - (Optional) Defines choices for the user and facilitates which files and/or directories to install based on the user's choices.
 
 ## Hosted Mods
 Mods that are self-hosted and published through M3 must be accessible somewhere: github, personal website, etc.
