@@ -1,5 +1,5 @@
 **Moogle Mod Manager** (M3) is able to discover published mods by two means:
-- [Published on Nexus](Published on Nexus)
+- [Published on Nexus](https://www.nexusmods.com/finalfantasy6pixelremaster/mods/57)
 - [Published a Hosted mod through M3](Published a Hosted mod through M3)
 
 ## Nexus Mods
