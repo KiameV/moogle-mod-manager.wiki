@@ -6,6 +6,7 @@ Specifies which files to _always_ install. This step can be specified alone or i
 - `Download Name` - Name of the download to get the file/directories from
 - `Files` - (Optional) Files to install from the download
 - `Dirs` - (Optional) Directories to install from the download
-Note: At least one File or Dir must be specified to be a valid `Always Install`. Both can be specified as well.
+
+**Note**: At least one File or Dir must be specified to be a valid `Always Install`. Both can be specified as well.
 
 [Examples](Example-File-Specifications)
