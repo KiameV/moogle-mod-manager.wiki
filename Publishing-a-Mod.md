@@ -3,7 +3,7 @@
 - [Published a Hosted Mod](https://github.com/KiameV/moogle-mod-manager/wiki/Publishing-a-Mod#hosted-mods)
 
 ## Nexus Mods
-M3 will find and allow users to discover Nexus-hosted mods through M3's Finder.
+M3 will find and allow users to discover Nexus-hosted mods through M3's Finder. Nexus mods are only allowed to support one game.
 
 Simple mods that have no choices can be installed directly by M3. In order for that to work, the _root_ directory must either be `Final Fantasy Data` or `Streaming Assets`. Otherwise the mod will fail to install.
 
