@@ -33,6 +33,5 @@ There must be _one_ `root` `Configuration`. When a user installs the mod, the `r
 
 ## Testing
 To verify that `Configurations` and `Choices` are setup correctly, `[Test]` can be used to see what it'll look like from the user's perspective.
-![image](https://user-images.githubusercontent.com/26260306/190879079-541135f4-09d9-4271-a174-67e351bd737f.png)
 
 ![image](https://user-images.githubusercontent.com/26260306/190879117-efaca295-dc3b-45dc-8913-37eff2a8adfb.png)
