@@ -6,7 +6,7 @@ A `Configuration` can have one or more `Choices`. Each `Choice` can specify anot
 There must be _one_ `root` `Configuration`. When a user installs the mod, the `root` `Configuration` is the fist `Configuration` shown to the user.
 
 ## Defining a Configuration
-![image](https://user-images.githubusercontent.com/26260306/190878910-01d0c87f-7c2e-44a6-aeb9-649ce15c6bb4.png)
+![image](https://user-images.githubusercontent.com/26260306/190878913-50a5dfb6-8484-463e-b4af-c55eb3c2eaa8.png)
 
 - `Name` - The name of the `Configuration`, this is displayed to the user as a header for the `Choices`
 - `Description` - (Optional) Gives more information to the user about their `Choices`
