@@ -1,6 +1,6 @@
 **Moogle Mod Manager** (M3) is able to discover published mods by two means:
 - [Published on Nexus](https://github.com/KiameV/moogle-mod-manager/wiki/Publishing-a-Mod#nexus-mods)
-- [Published a Hosted mod through M3](Published a Hosted mod through M3)
+- [Published a Hosted mod through M3](https://github.com/KiameV/moogle-mod-manager/wiki/Publishing-a-Mod#hosted-mods)
 
 ## Nexus Mods
 M3 will find and allow users to discover Nexus-hosted mods through M3's Finder.
