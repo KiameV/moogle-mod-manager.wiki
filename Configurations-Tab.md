@@ -5,7 +5,7 @@ A `Configuration` can have one or more `Choices`. Each `Choice` can specify anot
 
 There must be _one_ `root` `Configuration`. When a user installs the mod, the `root` `Configuration` is the fist `Configuration` shown to the user.
 
-## Defining a Configuration
+## Defining a `Configuration`
 ![image](https://user-images.githubusercontent.com/26260306/190878913-50a5dfb6-8484-463e-b4af-c55eb3c2eaa8.png)
 
 - `Name` - The name of the `Configuration`, this is displayed to the user as a header for the `Choices`
@@ -14,3 +14,17 @@ There must be _one_ `root` `Configuration`. When a user installs the mod, the `r
   - If no `Configuration` is marked as root, the top one will be shown first
 - `Preview Url` - (Optional) Image shown for the `Configuration`
 - `Choices` - One or more options the user has for the `Configuration`
+
+## Defining a `Choice`
+![image](https://user-images.githubusercontent.com/26260306/190878923-0fb6157f-00ff-4f00-b342-16213334afea.png)
+
+- `Name` - The name of the `Choice`, this is displayed to the user as the label to be selected
+- `Description` - (Optional) Gives more information about the `Choice`
+- `Next Configuration` - (Optional) If there is another `Configuration` after this `Choice` is selected, specify it here.
+- `Preview Url` - (Optional) Image shown when the `Choice` is selected
+- `Download Name` - (Optional) Specifies which `Download` to get the files/dirs from
+  - Must be set if there are Files/Dirs specified
+- Files - (Optional) Files to install from the download
+- Dirs - (Optional) Directories to install from the download
+
+**Note**: At least one File or Dir must be specified to be a valid Always Install. Both can be specified as well.
