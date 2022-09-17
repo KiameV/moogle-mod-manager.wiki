@@ -25,7 +25,7 @@ Paste a link to the mod in the next window and press "ok"
 On this page, there are multiple tabs to help define the mod. M3 will try its best to populate the fields.
 
 Tab descriptions: (click the link to get more information for each screen)
-* [Mod](NexusModGeneralTab) - General mod information
+* [Mod](Nexus-%60Mod%60-Tab) - General mod information
 * [Description](DescriptionTab) - Where the mod's description can be edited using _markdown_
 * [Compatibility](CompatibilityTab) - Specifies which mods are required for this mod to work and which mods are not compatible with this mod.
 * [Donation Links](DonationLinksTab) - List ways donations are accepted.
