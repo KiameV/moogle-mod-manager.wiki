@@ -1,4 +1,4 @@
-# Nexus  `Mod` Tab
+# `Mod` Tab
 ![image](https://user-images.githubusercontent.com/26260306/190865622-fee89a10-9b28-479b-9ae9-311fa10a799e.png)
 
 - `Working Dir` - (optional) Makes file navigation in `Always Install` and `Configurations` tabs easier.
