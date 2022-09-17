@@ -8,21 +8,4 @@ Specifies which files to _always_ install. This step can be specified alone or i
 - `Dirs` - (Optional) Directories to install from the download
 Note: At least one File or Dir must be specified to be a valid `Always Install`. Both can be specified as well.
 
-## Examples:
-zip:
-```
-StreamingAssets\assets\bundle.bundle
-```
-
-**Either**:
-
-`Files` can be written as:
-- `From` - "StreamingAssets/assets/bundle.bundle"
-- `To FF PR/` - "FINAL FANTASY VI_Data/StreamingAssets/assets/bundle.bundle"
-
-**Or**:
-
-`Dirs` can be written as:
-- From` - "StreamingAssets"
-- `To FF PR/` - "FINAL FANTASY VI_Data/StreamingAssets"
-- `Recursive` - checked
+[Examples](Example-File-Specifications)
