@@ -28,3 +28,5 @@ There must be _one_ `root` `Configuration`. When a user installs the mod, the `r
 - Dirs - (Optional) Directories to install from the download
 
 **Note**: At least one File or Dir must be specified to be a valid Always Install. Both can be specified as well.
+
+[File/Dir Examples](Example-File-Specifications)
