@@ -14,12 +14,13 @@ zip:
 StreamingAssets\assets\bundle.bundle
 ```
 
-Either:
+**Either**:
+
 `Files` can be written as:
 - `From` - "StreamingAssets/assets/bundle.bundle"
 - `To FF PR/` - "FINAL FANTASY VI_Data/StreamingAssets/assets/bundle.bundle"
 
-Or:
+**Or**:
 
 `Dirs` can be written as:
 - From` - "StreamingAssets"
