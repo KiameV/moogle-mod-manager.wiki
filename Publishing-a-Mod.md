@@ -28,6 +28,7 @@ Tab descriptions: (click the link to get more information for each screen)
 * [Mod](Mod-Tab-(Nexus)) - General mod information
 * [Description](Description-Tab) - Where the mod's description can be edited using _markdown_
 * [Compatibility](Compatibility-Tab) - Specifies which mods are required for this mod to work and which mods are not compatible with this mod.
+  * Note: If `unity player` is needed by your mod, _do not_ install it with your mod. Instead list `Unity Player` as a `Required` mod.
 * [Donation Links](Donation-Links-Tab) - List ways donations are accepted.
 * [Always Install](Always-Install-Tab) - (Optional) Defines which files and/or directories will always be installed. If no Configuration is needed, use this. This can be used in tandem with Configurations as well.
 * [Configurations](Configurations-Tab) - (Optional) Defines choices for the user and facilitates which files and/or directories to install based on the user's choices.
