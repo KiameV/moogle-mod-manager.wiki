@@ -26,7 +26,7 @@ Paste a link to the mod in the next window and press "ok"
 On this page, there are multiple tabs to help define the mod. M3 will try its best to populate the fields.
 
 Tab descriptions: (click the link to get more information for each screen)
-* [Mod](Tab-Mod-(Nexus)) - General mod information
+* [Mod](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Mod-(Nexus)) - General mod information
 * [Description](Description-Tab) - Where the mod's description can be edited using _markdown_
 * [Compatibility](Tab:-Compatibility) - Specifies which mods are required for this mod to work and which mods are not compatible with this mod.
   * If `unity player` is needed by your mod, _do not_ install it with your mod. Instead list `Unity Player` as a `Required` mod.
