@@ -1,6 +1,7 @@
 **Moogle Mod Manager** (M3) is able to discover published mods by two means:
 - [Published on Nexus Mod](https://github.com/KiameV/moogle-mod-manager/wiki/Publishing-a-Mod#nexus-mods)
 - [Published a Hosted Mod](https://github.com/KiameV/moogle-mod-manager/wiki/Publishing-a-Mod#hosted-mods)
+- [Final Steps](https://github.com/KiameV/moogle-mod-manager/wiki/Publishing-a-Mod#final-steps)
 
 ## Nexus Mods
 M3 will find and allow users to discover Nexus-hosted mods through M3's Finder. Nexus mods are only allowed to support one game.
@@ -50,3 +51,13 @@ Hosted mods can also support more than one game as long as the location of insta
   * If more than one game is specified, the file structure between games must be the same
 * [Always Install](Always-Install-Tab) - (Optional) Defines which files and/or directories will always be installed. If no Configuration is needed, use this. This can be used in tandem with Configurations as well.
 * [Configurations](Configurations-Tab) - (Optional) Defines choices for the user and facilitates which files and/or directories to install based on the user's choices.
+
+## Final Steps
+Once all data is filled in, there are additional actions that can be performed:
+- `Validate` - Creates a list of fields which were missed or incorrect - this must pass to `Publish` a mod
+- `Manual Edit` - Advanced use only and really just here for debugging
+  - `Copy as json` - copies the current `Mod Definition` to the clipboard
+  - `Paste as json` - pastes what's on the clip board to the current `Mod Definition`
+- `Save`
+  - 'as json` - creates a local `.json` file locally for later editing via `File`-> `Edit Mod`
+  - `submit for review (public release)` - This is how a mod is `Published` and/or `Updated`
