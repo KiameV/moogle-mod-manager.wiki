@@ -26,13 +26,13 @@ Paste a link to the mod in the next window and press "ok"
 On this page, there are multiple tabs to help define the mod. M3 will try its best to populate the fields.
 
 Tab descriptions: (click the link to get more information for each screen)
-* [Mod](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Mod-(Nexus)) - General mod information
-* [Description](Description-Tab) - Where the mod's description can be edited using _markdown_
-* [Compatibility](Tab:-Compatibility) - Specifies which mods are required for this mod to work and which mods are not compatible with this mod.
+* [Mod](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Mod-Info-(Nexus)) - General mod information
+* [Description](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Description) - Where the mod's description can be edited using _markdown_
+* [Compatibility](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Compatibility) - Specifies which mods are required for this mod to work and which mods are not compatible with this mod.
   * If `unity player` is needed by your mod, _do not_ install it with your mod. Instead list `Unity Player` as a `Required` mod.
-* [Donation Links](Donation-Links) - List ways donations are accepted.
-* [Always Install](Tab:-Always-Install) - (Optional) Defines which files and/or directories will always be installed. If no Configuration is needed, use this. This can be used in tandem with Configurations as well.
-* [Configurations](Tab:-Configurations) - (Optional) Defines choices for the user and facilitates which files and/or directories to install based on the user's choices.
+* [Donation Links](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Donation-Links) - List ways donations are accepted.
+* [Always Install](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Always-Install) - (Optional) Defines which files and/or directories will always be installed. If no Configuration is needed, use this. This can be used in tandem with Configurations as well.
+* [Configurations](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Configurations) - (Optional) Defines choices for the user and facilitates which files and/or directories to install based on the user's choices.
 
 ## Hosted Mods
 Mods that are self-hosted and published through M3 must be accessible somewhere: github, personal website, etc.
@@ -40,17 +40,17 @@ Mods that are self-hosted and published through M3 must be accessible somewhere:
 Hosted mods can also support more than one game as long as the location of install is the same for each game. ie: Every file/dir goes into the root game directory.
 
 ![image](https://user-images.githubusercontent.com/26260306/190938776-0e2fbf8e-24b7-4c9c-b8c4-6ad8658ded3d.png)
-* [Mod](Tab:-Mod-(Hosted)) - General mod information
-* [Description](Tab:-Description) - Where the mod's description can be edited using _markdown_
-* [Compatibility](Tab:-Compatibility) - Specifies which mods are required for this mod to work and which mods are not compatible with this mod.
+* [Mod](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Mod-Info-(Hosted)) - General mod information
+* [Description](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Description) - Where the mod's description can be edited using _markdown_
+* [Compatibility](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Compatibility) - Specifies which mods are required for this mod to work and which mods are not compatible with this mod.
   * If `unity player` is needed by your mod, _do not_ install it with your mod. Instead list `Unity Player` as a `Required` mod.
-* [Release Notes](Tab:-Release-Notes) - (Optional) Specify version release notes using _markdown_
-* [Downloadables](Tab:-Downloadables) - Defines the downloads that are a part of the mod, these will be used in Always Download and/or Configurations
-* [Donation Links](Tab:-Donation-Links) - List ways donations are accepted.
-* [Games](Tab:-Games) - Lists the supported Game/Games
+* [Release Notes](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Release-Notes) - (Optional) Specify version release notes using _markdown_
+* [Downloadables](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Downloadables) - Defines the downloads that are a part of the mod, these will be used in Always Download and/or Configurations
+* [Donation Links](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Donation-Links) - List ways donations are accepted.
+* [Games](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Games) - Lists the supported Game/Games
   * If more than one game is specified, the file structure between games must be the same
-* [Always Install](Tab:-Always-Install) - (Optional) Defines which files and/or directories will always be installed. If no Configuration is needed, use this. This can be used in tandem with Configurations as well.
-* [Configurations](Tab:-Configurations) - (Optional) Defines choices for the user and facilitates which files and/or directories to install based on the user's choices.
+* [Always Install](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Always-Install) - (Optional) Defines which files and/or directories will always be installed. If no Configuration is needed, use this. This can be used in tandem with Configurations as well.
+* [Configurations](https://github.com/KiameV/moogle-mod-manager/wiki/Tab:-Configurations) - (Optional) Defines choices for the user and facilitates which files and/or directories to install based on the user's choices.
 
 ## Final Steps
 Once all data is filled in, there are additional actions that can be performed:
