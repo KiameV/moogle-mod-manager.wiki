@@ -43,7 +43,7 @@ Hosted mods can also support more than one game as long as the location of insta
 * [Description](Description-Tab) - Where the mod's description can be edited using _markdown_
 * [Compatibility](Compatibility-Tab) - Specifies which mods are required for this mod to work and which mods are not compatible with this mod.
   * If `unity player` is needed by your mod, _do not_ install it with your mod. Instead list `Unity Player` as a `Required` mod.
-* [ReleaseNotes](Release-Notes-Tab) - (Optional) Specify version release notes using _markdown_
+* [Release Notes](Release-Notes-Tab) - (Optional) Specify version release notes using _markdown_
 * [Downloadables](Downloadables-Tab) - Defines the downloads that are a part of the mod, these will be used in Always Download and/or Configurations
 * [Donation Links](Donation-Links-Tab) - List ways donations are accepted.
 * [Games](Games-Tab) - Lists the supported Game/Games
