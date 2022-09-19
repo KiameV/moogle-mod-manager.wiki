@@ -6,5 +6,5 @@
 - `Author` - The mod's creator
 - `Category` - Used for filtering mods in the Moogle Mod Manager `Finder`
 - `Version` - The current iteration of the mod
-  - 
+  - Recommended to be a format of #.# or #.#.# so it can be easily parsed - 1.2 or 1.2.3
 - `Preview Url` - Main image to display to users in the Moogle Mod Manager `Finder` when the mod is selected
