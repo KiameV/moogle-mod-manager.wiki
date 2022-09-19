@@ -1,5 +1,5 @@
 # `Mod` Tab
-![image](https://user-images.githubusercontent.com/26260306/190865622-fee89a10-9b28-479b-9ae9-311fa10a799e.png)
+![image](https://user-images.githubusercontent.com/26260306/190943838-3a91ee6c-e293-4028-8ed5-0bc48dfb85c2.png)
 
 - `Working Dir` - (optional) Makes file navigation in `Always Install` and `Configurations` tabs easier
 - `Name` - The name of the mod
