@@ -46,6 +46,7 @@ Hosted mods can also support more than one game as long as the location of insta
 * [ReleaseNotes](Release-Notes-Tab) - (Optional) Specify version release notes using _markdown_
 * [Downloadables](Downloadables-Tab) - Defines the downloads that are a part of the mod, these will be used in Always Download and/or Configurations
 * [Donation Links](Donation-Links-Tab) - List ways donations are accepted.
-* [Games](Games-Tab) - 
+* [Games](Games-Tab) - Lists the supported Game/Games
+  * If more than one game is specified, the file structure between games must be the same
 * [Always Install](Always-Install-Tab) - (Optional) Defines which files and/or directories will always be installed. If no Configuration is needed, use this. This can be used in tandem with Configurations as well.
 * [Configurations](Configurations-Tab) - (Optional) Defines choices for the user and facilitates which files and/or directories to install based on the user's choices.
