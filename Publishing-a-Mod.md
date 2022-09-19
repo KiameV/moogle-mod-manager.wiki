@@ -20,7 +20,7 @@ Paste a link to the mod in the next window and press "ok"
 ![image](https://user-images.githubusercontent.com/26260306/189809848-f5ce3436-96d5-4e7d-8911-52d274b0e53b.png)
 
 ### Nexus Mod Definition
-![image](https://user-images.githubusercontent.com/26260306/189809915-8f142a31-570e-406a-8466-c052db491dc8.png)
+![image](https://user-images.githubusercontent.com/26260306/190942032-5d70112e-ce48-48d9-b3df-82cdcb71c09a.png)
 
 On this page, there are multiple tabs to help define the mod. M3 will try its best to populate the fields.
 
