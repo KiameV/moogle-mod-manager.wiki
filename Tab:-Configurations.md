@@ -35,3 +35,27 @@ There must be _one_ `root` `Configuration`. When a user installs the mod, the `r
 To verify that `Configurations` and `Choices` are setup correctly, `[Test]` can be used to see what it'll look like from the user's perspective.
 
 ![image](https://user-images.githubusercontent.com/26260306/190879117-efaca295-dc3b-45dc-8913-37eff2a8adfb.png)
+
+## Another way to think about Configs
+```
+                             [base config]
+     [choice 1]               [choice 2]                   [choice 3]
+        |                         |                            |
+[config from choice 1]      [config from choice 2]          ...
+    |             |              |          |
+  [ choice 1]   [choice 2]   [choice 1]    ...
+```
+Depending on how complex you want the tree, you'll have a Configuration for each choice to make
+
+Choices can also share a Config
+
+```
+Base Config
+- Choice 1 - install file 1 -> go to Config A
+- Choice 2 - install file 2 -> go to Config A
+
+Config A
+- Choice 1
+- Choice 2
+- Choice 3
+```
